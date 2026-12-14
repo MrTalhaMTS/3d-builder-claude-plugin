@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "3d-builder": {
+      "type": "http",
+      "url": "https://3dbuilder.dev/mcp"
+    }
+  }
+}

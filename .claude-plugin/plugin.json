@@ -1,0 +1,21 @@
+{
+  "name": "3d-builder",
+  "displayName": "3D Builder",
+  "version": "1.0.0",
+  "description": "Make scroll-driven 3D websites from a conversation: browse templates, start and adapt projects, follow builds and publish to a 3dbuilder.dev address.",
+  "author": {
+    "name": "3D Websites",
+    "url": "https://3dbuilder.dev"
+  },
+  "homepage": "https://3dbuilder.dev/claude",
+  "license": "MIT",
+  "keywords": [
+    "3d",
+    "website",
+    "builder",
+    "templates",
+    "publish",
+    "webgl"
+  ],
+  "privacyPolicyUrl": "https://3dbuilder.dev/privacy"
+}
